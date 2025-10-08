@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Currículo Interativo — Adrian Isaque</title>
+  <style>
+    :root {
+      --accent: #1967d2;
+      --accent-hover: #2a75e6;
+      --muted: #8b97a6;
+      --bg: #0b0b0b;
+      --card: #0f1720;
+      color-scheme: dark;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial;
+      background: linear-gradient(180deg, #040407 0%, #07080a 100%);
+      color: #e6eef8;
+      line-height: 1.6;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 28px;
+      border-bottom: 1px solid rgba(255,255,255,.04);
+      background: rgba(2,6,23,.6);
+      backdrop-filter: blur(6px);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .brand {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+    }
+    .brand img {
+      width: 56px;
+      height: 56px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid rgba(255,255,255,.06);
+    }
+    .brand h1 {
+      font-size: 18px;
+      margin: 0;
+    }
+
+    main {
+      max-width: 800px;
+      margin: 28px auto;
+      padding: 18px;
+    }
+    .intro {
+      display: grid;
+      grid-template-columns: 160px 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+    .card {
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border: 1px solid rgba(255,255,255,.03);
+      padding: 18px;
+      border-radius: 12px;
+    }
+    .profile-img {
+      width: 160px;
+      height: 160px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+    h2 { margin: 0 0 6px 0; }
+    p.lead { color: var(--muted); margin: 0 0 12px 0; }
+    .meta {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+    .meta a {
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+    .meta a:hover {
+      color: var(--accent);
+    }
+
+    .whatsapp-btn {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 10px 18px;
+      background: var(--accent);
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: background 0.25s ease;
+    }
+    .whatsapp-btn:hover {
+      background: var(--accent-hover);
+    }
+
+    footer {
+      max-width: 800px;
+      margin: 28px auto;
+      padding: 12px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 680px) {
+      .intro {
+        grid-template-columns: 120px 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="profile.png" alt="Foto de perfil de Adrian Isaque">
+      <div>
+        <h1 id="nome">Adrian Isaque de Almeida</h1>
+        <div style="color:var(--muted);font-size:13px">
+          Estudante • Análise e Desenvolvimento de Sistemas • Desenvolvedor de Banco de Dados
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro card" id="about">
+      <img class="profile-img" src="profile.jpg" alt="Foto de Adrian Isaque">
+      <div>
+        <h2>Olá, eu sou <span id="nomeSmall">Adrian Isaque</span> 👋</h2>
+        <p class="lead">
+          Estudante de TI com foco em <strong>Banco de Dados</strong>, atualmente cursando Análise e Desenvolvimento de Sistemas. Tenho interesse em projetos que envolvem modelagem de dados, criação de estruturas otimizadas e manipulação eficiente de informações. Busco constantemente aprimorar minhas habilidades técnicas e aplicá-las na construção de soluções práticas e escaláveis. Também possuo experiência com design, o que me ajuda a unir lógica e estética no desenvolvimento de interfaces e sistemas.
+        </p>
+
+        <div class="meta">
+          <a href="mailto:Adrian.isaque04@gmail.com">Adrian.isaque04@gmail.com</a>
+          <a href="tel:+5515996517218">+55 15 99651-7218</a>
+          <a href="https://github.com/seu-usuario" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/adrian33854_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+
+        <a class="whatsapp-btn" href="https://wa.me/5515996517218?text=Olá%20Adrian!%20Vim%20pelo%20seu%20currículo%20online." target="_blank">
+          💬 Fale comigo no WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:18px">
+      <h3>Resumo Rápido</h3>
+      <p style="color:var(--muted);font-size:13px">
+        Profissional proativo, com experiência anterior como designer, atualmente focado no desenvolvimento e gerenciamento de banco de dados.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <small>© 2025 Adrian Isaque — Todos os direitos reservados.</small>
+  </footer>
+</body>
+</html>
